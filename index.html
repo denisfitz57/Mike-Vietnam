@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mike Fitzpatrick — Vietnam Remembrances</title>
+  <link rel="stylesheet" href="assets/site.css" />
+  <meta name="description" content="A narrative and archival presentation of Mike Fitzpatrick's Vietnam remembrances, with historical clippings and a memorial photo." />
+
+  <!-- Hypothes.is: fine-grained inline annotations on a static site -->
+  <script>
+    // Optional: configure Hypothes.is behavior.
+    // To force annotations into a private group, set the group id below:
+    // window.hypothesisConfig = function () { return { openSidebar: false, showHighlights: true, group: 'YOUR_GROUP_ID' }; };
+    window.hypothesisConfig = function () {
+      return { openSidebar: false, showHighlights: true };
+    };
+  </script>
+  <script async src="https://hypothes.is/embed.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <h1>Mike Fitzpatrick — Vietnam Remembrances</h1>
+        <p>A readable, shareable memorial page built from a primary narrative document, with period newspaper clippings and contextual images.</p>
+        <div class="meta-bar" id="commentHint"></div>
+        <div class="meta-bar">
+          <span class="badge">Static site (GitHub Pages-friendly)</span>
+          <span class="badge">Fine-grained comments via Hypothes.is</span>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="images/MainImage.jpeg" alt="Main image" />
+        <figcaption style="margin-top:10px; color:var(--muted); font-size:.95rem">At the Vietnam Veterans Memorial: a moment of remembrance and reflection.</figcaption>
+      </figure>
+    </header>
+
+    <div class="main">
+      <aside>
+        <div class="small">
+          <strong>How to comment</strong><br/>
+          Highlight any text, then use the Hypothes.is sidebar to add a note (requires a free Hypothes.is account).
+          <div style="height:10px"></div>
+          <strong>Tip</strong><br/>
+          For “family & friends only” comments, create a Hypothes.is <em>private group</em> and set its ID in <code>index.html</code>.
+        </div>
+        <hr/>
+        <div class="small"><strong>Contents</strong></div>
+        <nav id="toc" aria-label="Table of contents"></nav>
+      </aside>
+
+      <article id="article">
+        <p>Loading…</p>
+      </article>
+    </div>
+
+    <footer>
+      Built as a static site. Images and text should only be used with appropriate permissions and consideration for privacy.
+    </footer>
+  </div>
+
+  <!-- Markdown rendering (no build step) -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
